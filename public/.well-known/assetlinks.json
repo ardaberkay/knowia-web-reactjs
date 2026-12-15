@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.arda.knowia",
+      "sha256_cert_fingerprints": [
+        "49:BA:8E:A8:97:68:78:A8:23:32:EB:6A:01:BF:36:7B:D3:33:56:CE:FC:E4:F6:3F:08:E4:19:8A:E2:39:AA:45"
+      ]
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["X8SXBU4625.com.arda.knowia"],
+        "components": [
+          {
+            "/": "/deck/*",
+            "comment": "Shared Knowia decks and cards"
+          }
+        ]
+      }
+    ]
+  }
+}
